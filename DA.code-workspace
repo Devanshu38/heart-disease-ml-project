@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../DA"
+		},
+		{
+			"path": "D:/sem v ADSA"
+		},
+		{
+			"path": "../machine learing/ML Project"
+		}
+	],
+	"settings": {
+		"java.debug.settings.onBuildFailureProceed": true
+	}
+}
